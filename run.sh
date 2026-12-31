@@ -69,7 +69,7 @@ mkdir -p tmp
 echo "Cloning repositories..."
 git clone --depth 1 --branch="$OP_BRANCH" "$OP_REPO" "$OP_DIR"
 git clone --depth 1 --branch="$SP_C3X_STAGING_BRANCH" "$SP_C3X_STAGING_REPO" "$SP_C3X_STAGING_DIR"
-git clone --depth 1 --branch="$SP_C3_STAGING_BRANCH" "$SP_C3_STAGING_REPO" "$SP_C3_STAGING_DIR"
+git clone --single-branch --no-tags --branch="$SP_C3_STAGING_BRANCH" "$SP_C3_STAGING_REPO" "$SP_C3_STAGING_DIR"
 git clone --depth 1 --branch="$SP_C4_RELEASE_BRANCH" "$SP_C4_RELEASE_REPO" "$SP_C4_RELEASE_DIR"
 git clone --depth 1 --branch="$SP_C3X_RELEASE_BRANCH" "$SP_C3X_RELEASE_REPO" "$SP_C3X_RELEASE_DIR"
 git clone --depth 1 --branch="$SP_C3X_DEV_BRANCH" "$SP_C3X_DEV_REPO" "$SP_C3X_DEV_DIR"

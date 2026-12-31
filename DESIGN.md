@@ -3,7 +3,7 @@
 * The repository is powered by GitHub Actions.
 * The GitHub Action will run a script that will:
   * Clone the `nightly-dev` branch of comma.ai openpilot and `staging-c3-new` branch of sunnypilot.
-  * For optimization, the script will use shallow cloning to reduce the amount of data transferred. Just `--depth=1` will be used to clone the latest commit only.
+  * Use depth 1 except for `staging-tici`. Fetch that branch with its full history so GitHub receives intermediate commits when upstream advances multiple times between syncs.
   * The work will be done in `tmp/` of this repository's working directory to not interfere with the repository's main directory.
   * `tmp/` is `gitignore`d to prevent committing temporary files.
   * Apply patches to the cloned repository to support the 6MT TSS2 Corollas.
